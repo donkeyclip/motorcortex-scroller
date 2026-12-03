@@ -19,8 +19,7 @@ class Player {
    *  - color: the color of the scrollbar (default purple)
    *  - position: (either "left", "right", "top" or "bottom", default "right")
    **/
-  constructor() {
-    let options = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+  constructor(options = {}) {
     this.clip = options.clip;
     this.host = this.clip.props.host;
     this.swipeAxis = (options.swipeAxis || "vertical") === "vertical" ? "clientY" : "clientX";
